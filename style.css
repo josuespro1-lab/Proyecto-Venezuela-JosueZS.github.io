@@ -1,0 +1,431 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#f4f7fa;
+color:#333;
+}
+
+/* MENU */
+
+header{
+background:#002855;
+position:fixed;
+width:100%;
+top:0;
+z-index:1000;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 8%;
+}
+
+.logo{
+color:white;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+transition:.3s;
+}
+
+nav a:hover{
+color:#FFD54F;
+}
+
+/* BANNER */
+
+.banner{
+margin-top:70px;
+height:90vh;
+background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+url("https://www.lampadia.com/wp-content/uploads/2026/07/escombors.png");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+}
+
+.banner-texto{
+color:white;
+max-width:800px;
+}
+
+.banner h1{
+font-size:50px;
+margin-bottom:20px;
+}
+
+.banner p{
+font-size:20px;
+margin-bottom:35px;
+}
+
+.boton{
+background:#FFD54F;
+padding:15px 35px;
+text-decoration:none;
+color:#222;
+border-radius:30px;
+font-weight:bold;
+}
+
+.boton:hover{
+background:#ffc107;
+}
+
+/* PRESENTACION */
+
+.presentacion{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:80px 10%;
+gap:50px;
+background:white;
+}
+
+.presentacion img{
+width:45%;
+border-radius:12px;
+}
+
+.presentacion h2{
+font-size:35px;
+color:#002855;
+margin-bottom:20px;
+}
+
+.presentacion p{
+font-size:18px;
+line-height:1.7;
+}
+
+/* CARDS */
+
+.contenidos{
+padding:80px 10%;
+text-align:center;
+}
+
+.contenidos h2{
+font-size:38px;
+margin-bottom:50px;
+color:#002855;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card i{
+font-size:55px;
+color:#ff9800;
+margin-bottom:20px;
+}
+
+.card h3{
+margin-bottom:15px;
+}
+
+/* CONCIENCIA */
+
+.conciencia{
+display:flex;
+align-items:center;
+justify-content:center;
+padding:80px 10%;
+background:#e8f1ff;
+gap:40px;
+}
+
+.conciencia img{
+width:45%;
+border-radius:12px;
+}
+
+.conciencia h2{
+font-size:35px;
+margin-bottom:20px;
+color:#002855;
+}
+
+.conciencia p{
+font-size:18px;
+line-height:1.8;
+}
+
+/* TESTIMONIOS */
+
+.testimonios{
+padding:80px 10%;
+text-align:center;
+background:white;
+}
+
+.testimonios h2{
+font-size:40px;
+margin-bottom:40px;
+}
+
+.opiniones{
+display:flex;
+gap:30px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.opinion{
+background:#f5f5f5;
+padding:30px;
+width:320px;
+border-radius:15px;
+box-shadow:0 3px 10px rgba(0,0,0,.15);
+}
+
+/* CONTACTO */
+
+.contacto{
+padding:80px 10%;
+background:#002855;
+color:white;
+}
+
+.contacto h2{
+text-align:center;
+margin-bottom:30px;
+}
+
+form{
+max-width:700px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:18px;
+}
+
+input,
+select,
+textarea{
+
+padding:15px;
+border:none;
+border-radius:8px;
+font-size:16px;
+
+}
+
+button{
+padding:15px;
+background:#FFD54F;
+border:none;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+border-radius:8px;
+}
+
+button:hover{
+background:#ffc107;
+}
+
+/* FOOTER */
+
+footer{
+background:#001b38;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+footer i{
+margin:15px;
+font-size:25px;
+cursor:pointer;
+}
+
+footer i:hover{
+color:#FFD54F;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.presentacion,
+.conciencia{
+
+flex-direction:column;
+
+}
+
+.presentacion img,
+.conciencia img{
+
+width:100%;
+
+}
+
+.banner h1{
+font-size:36px;
+}
+
+nav{
+flex-direction:column;
+gap:15px;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+}
+
+.redes a{
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 25px;
+    transition: .3s;
+}
+
+.redes a:hover{
+    color: #FFD54F;
+}
+
+/*PARTE SLIDER*/
+
+.slider{
+    position:relative;
+    width:100%;
+    max-width:1200px;
+    height:500px;
+    margin:90px auto 50px;
+    overflow:hidden;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+.slides{
+    width:100%;
+    height:100%;
+    position:relative;
+}
+
+.slide{
+    position:absolute;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    opacity:0;
+    transition:opacity .6s ease;
+}
+
+.slide.active{
+    opacity:1;
+}
+
+.prev,
+.next{
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
+    background:rgba(0,0,0,.5);
+    color:white;
+    border:none;
+    font-size:35px;
+    width:50px;
+    height:50px;
+    cursor:pointer;
+    z-index:10;
+    border-radius:50%;
+}
+
+.prev{
+    left:20px;
+}
+
+.next{
+    right:20px;
+}
+
+.prev:hover,
+.next:hover{
+    background:#002855;
+}
+
+/*Arreglo de flecha*/
+
+.prev,
+.next{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    
+    width: 55px;
+    height: 55px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+
+    font-size: 28px;
+    font-weight: bold;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+    transition: 0.3s;
+    z-index: 100;
+}
+
+.prev{
+    left: 20px;
+}
+
+.next{
+    right: 20px;
+}
+
+.prev:hover,
+.next:hover{
+    background: #FFD54F;
+    color: #002855;
+}
